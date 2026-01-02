@@ -1,2 +1,16 @@
+@use "bootstrap" as *;
 /* You can add global styles to this file, and also import other style files */
 @import 'assets/css/bootstrap.min.css';
+
+
+$darkZoneColor: #1e3a8a;  
+$lightZoneColor: #e5e7eb;  
+
+
+$primary: $darkZoneColor;
+$secondary: $lightZoneColor;
+
+
+
+
+
